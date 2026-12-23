@@ -6,9 +6,7 @@ Développer avec Spring Boot un micro-service bancaire en trois couches, et expo
 
 Le service permet de consulter, créer, modifier et supprimer des clients, de consulter et créer des comptes bancaires, d'effectuer des virements et de lister les transactions.
 
-## Projet de base
 
-Ce projet part de [abbouformations/bank-service-graphql](https://github.com/abbouformations/bank-service-graphql), cloné pour ce TP. Il fournit le modèle, les couches DAO et métier et l'API GraphQL. Ont été ajoutés : les connecteurs REST, SOAP et gRPC, la documentation OpenAPI, la validation des requêtes et la collection Postman.
 
 ## Architecture
 
